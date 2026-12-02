@@ -1,0 +1,19 @@
+/* 首屏骨架：避免 Vue 挂载前的白屏闪烁。由 index.html 直接引入，不参与打包 */
+html, body { margin: 0; height: 100%; background: #0e1013; }
+#app { min-height: 100%; }
+.boot {
+  position: fixed; inset: 0;
+  display: grid; place-content: center; gap: 18px; justify-items: center;
+  color: #c9a961;
+  font: 300 20px/1.6 "Songti SC", "SimSun", serif;
+  letter-spacing: .5em;
+}
+.boot i {
+  display: block; width: 120px; height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a961, transparent);
+  animation: bootline 1.2s ease-in-out infinite;
+}
+@keyframes bootline {
+  0%, 100% { opacity: .25; transform: scaleX(.6); }
+  50% { opacity: 1; transform: scaleX(1); }
+}
