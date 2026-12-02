@@ -1,0 +1,28 @@
+{
+  "name": "sanguo-rag-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "基于《三国演义》的 RAG 可观测工作台 · 纯前端 Mock",
+  "scripts": {
+    "build:corpus": "node scripts/build-corpus.mjs",
+    "predev": "npm run build:corpus",
+    "prebuild": "npm run build:corpus",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "gpt-tokenizer": "^4.1.2",
+    "opencc-js": "^1.4.2",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vue-tsc": "^2.2.0"
+  }
+}

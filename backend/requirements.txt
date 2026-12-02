@@ -1,0 +1,10 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.0
+httpx==0.28.1
+pymilvus==2.5.5
+minio==7.2.15
+rank-bm25==0.2.2
+jieba==0.42.1
+python-dotenv==1.0.1

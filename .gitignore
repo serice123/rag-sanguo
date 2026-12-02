@@ -1,0 +1,54 @@
+# 依赖
+node_modules
+
+# 构建产物
+dist
+dist-ssr
+public/full-corpus.json
+
+# 本地配置与日志
+*.local
+*.log
+.DS_Store
+
+# 下载与生成的中间数据
+raw-chapters.json
+chapter-meta.json
+scratch/
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地服务数据与模型
+backend/volumes/
+backend/models/
+backend/.index_state.json
+
+# 临时诊断文件
+.workbuddy/
+undefined/
+%SystemDrive%/
+_*.py
+_*.mjs
+_*.json
+attu-diag.mjs
+# GitHub 清理：无关产物、调试与本地数据（不入库）
+.trae/
+.agent-teams/
+public/vendor/
+public/wallpapers/
+_*.txt
+_*.html
+_cors_img_server.py
+debug.log
+backend/_q.json
+scripts/eval_*.py
+scripts/export_ragas_html.py
+scripts/__pycache__/
+*.pyc
